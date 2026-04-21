@@ -1,0 +1,43 @@
+{
+  "files": {
+    "main.css": "/stellar-portfolio/static/css/main.bf527ff2.css",
+    "main.js": "/stellar-portfolio/static/js/main.37a15ca1.js",
+    "static/js/787.a916459d.chunk.js": "/stellar-portfolio/static/js/787.a916459d.chunk.js",
+    "static/media/contact-img.png": "/stellar-portfolio/static/media/contact-img.0a175918927309f066d8.png",
+    "static/media/logo.svg": "/stellar-portfolio/static/media/logo.4c35433644a69bd45a4fad97df2a6d34.svg",
+    "static/media/banner-bg.png": "/stellar-portfolio/static/media/banner-bg.59a07251153856c84aef.png",
+    "static/media/color-sharp.png": "/stellar-portfolio/static/media/color-sharp.bea361cfef80fefc2d1e.png",
+    "static/media/color-sharp2.png": "/stellar-portfolio/static/media/color-sharp2.c87586c6c2f549cb4aa6.png",
+    "static/media/project-img5.png": "/stellar-portfolio/static/media/project-img5.10ddb5007dae6ae8d8e9.png",
+    "static/media/project-img6.png": "/stellar-portfolio/static/media/project-img6.10932a3b1c94275eb014.png",
+    "static/media/project-img4.png": "/stellar-portfolio/static/media/project-img4.5f88c0bd9863bc45e582.png",
+    "static/media/header-img.svg": "/stellar-portfolio/static/media/header-img.84bf93eb20488a753440bf83d27db7bb.svg",
+    "static/media/project-img7.png": "/stellar-portfolio/static/media/project-img7.e99d4c77b53b420c57bf.png",
+    "static/media/CentraNo2-Bold.ttf": "/stellar-portfolio/static/media/CentraNo2-Bold.2faff7f7d3fc92a2fcd9.ttf",
+    "static/media/CentraNo2-Medium.ttf": "/stellar-portfolio/static/media/CentraNo2-Medium.f94be5b326d78bb32b95.ttf",
+    "static/media/CentraNo2-Book.ttf": "/stellar-portfolio/static/media/CentraNo2-Book.2b143fa4b734a3584043.ttf",
+    "static/media/footer-bg.png": "/stellar-portfolio/static/media/footer-bg.7bd67c0f73571d0acc02.png",
+    "static/media/project-img2.png": "/stellar-portfolio/static/media/project-img2.2e52097c417f9f1134b0.png",
+    "static/media/logo.png": "/stellar-portfolio/static/media/logo.977777d8272fa88fa9a1.png",
+    "static/media/project-img3.png": "/stellar-portfolio/static/media/project-img3.675b30d2f975a1bc1d09.png",
+    "static/media/revicons.eot": "/stellar-portfolio/static/media/revicons.a77de540a38981833f9e.eot",
+    "static/media/revicons.ttf": "/stellar-portfolio/static/media/revicons.57fd05d4ae650374c8de.ttf",
+    "static/media/revicons.woff": "/stellar-portfolio/static/media/revicons.e8746a624ed098489406.woff",
+    "static/media/meter2.svg": "/stellar-portfolio/static/media/meter2.1b8f416eccd1ee162218b8528a1c5cdc.svg",
+    "static/media/meter1.svg": "/stellar-portfolio/static/media/meter1.c4085ff859afbd8488e9da47d4953850.svg",
+    "static/media/meter3.svg": "/stellar-portfolio/static/media/meter3.2201f7e4df22bc4b08180210474f28cc.svg",
+    "static/media/nav-icon3.svg": "/stellar-portfolio/static/media/nav-icon3.08b285abb8e118b52637efa5d65c5367.svg",
+    "index.html": "/stellar-portfolio/index.html",
+    "static/media/nav-icon1.svg": "/stellar-portfolio/static/media/nav-icon1.721d5414c26365f117e71d46b6641cb2.svg",
+    "static/media/arrow2.svg": "/stellar-portfolio/static/media/arrow2.3d9522b6fd8f2464b7200ebf2c1bb09a.svg",
+    "static/media/arrow1.svg": "/stellar-portfolio/static/media/arrow1.0c89b5b635adf255c2822c630aaa6ccf.svg",
+    "static/media/nav-icon2.svg": "/stellar-portfolio/static/media/nav-icon2.178f497aa17b70c42df2a1a8c926ed01.svg",
+    "main.bf527ff2.css.map": "/stellar-portfolio/static/css/main.bf527ff2.css.map",
+    "main.37a15ca1.js.map": "/stellar-portfolio/static/js/main.37a15ca1.js.map",
+    "787.a916459d.chunk.js.map": "/stellar-portfolio/static/js/787.a916459d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bf527ff2.css",
+    "static/js/main.37a15ca1.js"
+  ]
+}
